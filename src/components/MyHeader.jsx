@@ -2,10 +2,10 @@ import NavbarHeader from "./navbarHeader";
 const MyHeader = () => {
     return (
         <header>
-            <figure>
-                <img src="./img/dc-logo.png" alt="Logo DC"/>
-            </figure>
+          <div className="container">
+            <img className="logo-header" src="./img/dc-logo.png" alt="Logo DC"/>
             <NavbarHeader/>
+          </div>
         </header>
     )
 }

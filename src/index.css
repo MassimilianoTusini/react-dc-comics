@@ -19,21 +19,38 @@
   box-sizing: border-box;
 }
 
+body{
+  font-family: "Open Sans", sans-serif;
+}
 
 /* Regole header */
 header{
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
   background-color: white;
+  padding: 15px 0;
 }
 
-.header-nav{
+.container{
+  max-width: 800px;
   display: flex;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
 }
 
-/* Regole liste */
+.logo-header{
+  width: 60px;
+}
 
-ul{
+.header-nav ul{
+  display: flex;
+  gap: 10px;
   list-style-type: none;
 }
+
+.header-nav a{
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
