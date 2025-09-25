@@ -9,12 +9,12 @@ const NavbarMain = () => {
 
   return (
     <div className="main-nav">
-      {mainLinks.map((mainLink, index) => (
-        <div className="feature" key={index}>
-          <img src={mainLink.img} alt={mainLink.text} className="navbar-icons" />
-          <p>{mainLink.text}</p>
-        </div>
-      ))}
+        {mainLinks.map((mainLink, index) => (
+          <div className="feature" key={index}>
+            <img src={mainLink.img} alt={mainLink.text} className="navbar-icons" />
+            <p>{mainLink.text}</p>
+          </div>
+        ))}
     </div>
   );
 };
