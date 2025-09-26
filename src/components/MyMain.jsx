@@ -1,5 +1,8 @@
 import NavbarMain from "./NavbarMain";
 import comics from "./comics";
+import Card from "./Card";
+
+
 const MyMain = () => {
     return (
         <main>
@@ -8,12 +11,11 @@ const MyMain = () => {
                 <h2 className="section-title">CURRENT SERIES</h2>
                 <div className="card-container">
                     {comics.map((comic)=> (
-                        <div className="comic-card" key={comic.id}>
-                            <figure>
-                                <img src={comic.thumb} alt={comic.title}/>
-                            </figure>
-                            <p>{comic.series.toUpperCase()}</p>
-                        </div>
+                        <Card
+                        key={comic.id}
+                        thumb={comic.thumb}
+                        series={comic.series}
+                        />
                     ))}
                 </div>
             </section>
